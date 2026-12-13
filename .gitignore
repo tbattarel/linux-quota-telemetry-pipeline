@@ -1,0 +1,15 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Generated logs & runtime temp files
+*.log
+temp.txt
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
