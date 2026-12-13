@@ -9,6 +9,16 @@ venv/
 *.log
 temp.txt
 
+# LaTeX sources & temp files
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
 # OS & IDE
 .DS_Store
 Thumbs.db

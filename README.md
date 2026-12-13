@@ -39,6 +39,7 @@ linux-quota-telemetry-pipeline/
 ├── notebooks/
 │   └── quota_analysis.ipynb # Exploratory analysis & report notebook (French)
 ├── requirements.txt
+├── LICENSE
 └── .gitignore
 ```
 
@@ -68,3 +69,7 @@ sudo bash bash/init.sh
 ```
 
 **Author:** Tao Battarel *(co-authored with an anonymized teammate)*
+
+## License
+
+This project is licensed under the [MIT](LICENSE) License.
